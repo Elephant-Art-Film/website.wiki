@@ -1,5 +1,3 @@
-# News page
-
 <https://elephant-art-film.com/news>
 
 ## Thumbnails
